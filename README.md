@@ -6,6 +6,16 @@ Currently, two official plugins are available:
 
 - [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
 - [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+# Prettier 配置说明
+
+- `semi: true` - 语句末尾使用分号
+- `trailingComma: "es5"` - 对象/数组末尾逗号
+- `singleQuote: true` - 使用单引号
+- `printWidth: 80` - 每行最大字符数
+- `tabWidth: 2` - 缩进空格数
+- `useTabs: false` - 使用空格而非Tab
+- `bracketSpacing: true` - 对象括号内添加空格
+- `arrowParens: "avoid"` - 箭头函数单参数不加括号
 
 ## React Compiler
 
